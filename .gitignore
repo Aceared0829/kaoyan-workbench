@@ -1,0 +1,17 @@
+# 依赖
+node_modules/
+
+# 构建产物（由 pnpm build / node scripts/*.mjs 生成）
+lib/
+preview-out/
+preview/panel.html
+preview/frame*.html
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+*.log
+
+# 本地临时
+.bak-*
+*.bak

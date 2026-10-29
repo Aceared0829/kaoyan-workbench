@@ -1,0 +1,6 @@
+# 本插件的 bundle patch。
+# host 侧加载包的 main 入口（普通 Cordis 插件）；
+# dsh.client 声明让 web 应用把 ./client 作为浏览器侧加载。
+- insert:
+    - id: kaoyan-workbench
+      name: kaoyan-workbench
