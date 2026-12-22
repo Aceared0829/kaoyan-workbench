@@ -111,7 +111,7 @@ node ./preview-out/preview/build.js   # 生成 preview/panel.html
 
 ## 许可
 
-MIT
+项目自有内容采用 [MITNC-1.0](LICENSE)。此前版本已授予的许可继续按当时的条款适用。
 
 ## powered by dsh
 
