@@ -46,7 +46,7 @@
     "test": "vitest run",
     "verify": "node scripts/verify.mjs"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "types": "lib/index.d.ts",
   "pnpm": {
     "onlyBuiltDependencies": [
